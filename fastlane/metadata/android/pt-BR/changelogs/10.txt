@@ -1,0 +1,3 @@
+• Adicionada verificação manual de atualizações via GitHub Releases nas Configurações (desativável na compilação F-Droid).
+• Revisão da tela de Ajuda/Créditos com aviso de saúde, privacidade offline-first e licenças completas.
+• Documentação pública atualizada (LICENSE GPL-3.0, NOTICE e README).

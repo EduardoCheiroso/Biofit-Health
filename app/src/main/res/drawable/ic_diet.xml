@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Material Rounded: restaurant -->
+    <path
+        android:fillColor="#FF000000"
+        android:pathData="M16,6V12C16,13.1 16.9,14 18,14H19V21C19,21.55 19.45,22 20,22C20.55,22 21,21.55 21,21V3.13C21,2.48 20.39,2.0 19.76,2.16C17.56,2.71 16,4.69 16,6ZM11,9H9V3C9,2.45 8.55,2 8,2C7.45,2 7,2.45 7,3V9H5V3C5,2.45 4.55,2 4,2C3.45,2 3,2.45 3,3V9C3,11.12 4.66,12.84 6.75,12.97V21C6.75,21.55 7.2,22 7.75,22H8.25C8.8,22 9.25,21.55 9.25,21V12.97C11.34,12.84 13,11.12 13,9V3C13,2.45 12.55,2 12,2C11.45,2 11,2.45 11,3V9Z" />
+</vector>

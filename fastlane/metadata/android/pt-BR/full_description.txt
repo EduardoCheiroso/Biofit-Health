@@ -1,0 +1,13 @@
+O Biofit-Health é um aplicativo Android nativo para registro pessoal de musculação, calistenia, dieta, corrida, natação, medidas corporais e calendário de treinos — 100% offline-first, sem conta, sem anúncios e sem rastreadores.
+
+Recursos principais:
+• Treinos e rotinas: catálogo offline de exercícios (free-exercise-db e MoveKit), registro de séries, cargas (kg/lb), recordes pessoais, histórico ilimitado, cronômetro de descanso e Mapa Muscular 2D nativo.
+• Dieta offline: Tabela TACO (4ª edição, 597 alimentos), alimentos próprios, receitas e planejador de refeições.
+• Corrida, passos e natação: GPS offline sem Google Play Services, treinos intervalados estruturados e alertas de áudio.
+• Backup e portabilidade: backup completo local (.json), backup semanal automático (SAF) e importação/exportação .csv.
+
+Privacidade:
+Todos os dados ficam salvos apenas localmente no dispositivo. Nenhum dado pessoal é enviado para servidores externos.
+
+Aviso de saúde:
+Aplicativo estritamente informativo e educacional; não substitui avaliação ou acompanhamento de médico, nutricionista ou profissional de Educação Física.

@@ -1,0 +1,88 @@
+Biofit-Health — Avisos de Licenças e Créditos de Terceiros (NOTICE)
+===================================================================
+
+Copyright (C) 2025-2027 AveChristusRex
+Licenciado sob a GNU General Public License v3.0 (GPL-3.0). Veja o arquivo LICENSE.
+
+Este projeto incorpora, adapta ou utiliza como referência as seguintes bases de
+dados abertas, recursos visuais e bibliotecas de software livre:
+
+-------------------------------------------------------------------------------
+1. Bases de dados e ativos embutidos (offline)
+-------------------------------------------------------------------------------
+
+- free-exercise-db
+  Origem: https://github.com/yuhonas/free-exercise-db
+  Uso: Base aberta de exercícios resistidos e de peso corporal traduzida/adaptada
+       em `app/src/main/assets/free_exercise_db_pt.json`.
+  Licença: Unlicense (domínio público).
+
+- MoveKit Exercise Database
+  Origem: https://github.com/movekit-dev/exercise-database
+  Uso: Catálogo de exercícios de calistenia e peso corporal adaptado em formato
+       enxuto offline em `app/src/main/assets/calisthenics_movekit_pt.json`.
+  Licença: Creative Commons Attribution 4.0 International (CC BY 4.0).
+  https://creativecommons.org/licenses/by/4.0/
+
+- Tabela TACO — 4ª edição (NEPA/Unicamp) via taco-api
+  Origem dos dados: Núcleo de Estudos e Pesquisas em Alimentação (NEPA/Unicamp).
+  Estruturação/CSVs: Raul de Melo (https://github.com/raulfdm/taco-api).
+  Uso: 597 alimentos com composição nutricional por 100 g em
+       `app/src/main/assets/taco_foods_pt.json`.
+  Licença: Dados acadêmicos públicos NEPA/Unicamp; estruturação `taco-api` sob
+           MIT License.
+
+- react-body-highlighter
+  Origem: https://github.com/giavinh79/react-body-highlighter
+  Uso: Silhuetas anatômicas 2D (Frente e Costas) convertidas para polígonos
+       nativos em Kotlin/Canvas em `BodyHighlighterPaths.kt`.
+  Licença: MIT License — Copyright (c) 2020 GV79.
+
+- Fonte Poppins
+  Origem: Indian Type Foundry / Google Fonts.
+  Uso: Tipografia principal embutida em `app/src/main/res/font/poppins_*.ttf`.
+  Licença: SIL Open Font License 1.1 (OFL-1.1).
+
+- Material Symbols / Material Icons (Rounded)
+  Origem: Google (https://fonts.google.com/icons).
+  Uso: Ícones vetoriais em `app/src/main/res/drawable/ic_*.xml`.
+  Licença: Apache License 2.0.
+
+-------------------------------------------------------------------------------
+2. Referências arquiteturais de código aberto
+-------------------------------------------------------------------------------
+
+- OpenTracks
+  Origem: https://github.com/OpenTracksApp/OpenTracks
+  Uso: Referência conceitual para filtragem de pontos GPS offline (precisão,
+       descarte de ruído parado e saltos irreais) sem dependência de Google Play
+       Services.
+  Licença: Apache License 2.0.
+
+- RunnerUp
+  Origem: https://github.com/jonasoreland/runnerup
+  Autor original: Jonas Oreland e contribuidores.
+  Uso: Referência arquitetural para treinos intervalados estruturados, cálculo de
+       pace alvo, parciais por volta (laps) e alertas de áudio — reimplementado em
+       Kotlin puro para Corrida e Natação.
+  Licença: GNU General Public License v3.0 (GPL-3.0).
+
+-------------------------------------------------------------------------------
+3. Bibliotecas Android, Kotlin e Ferramentas de Build/Teste
+-------------------------------------------------------------------------------
+
+- AndroidX (Core KTX, Activity Compose, Lifecycle, Room, WorkManager, DocumentFile),
+  Jetpack Compose e Material 3 (Google)
+  Licença: Apache License 2.0.
+
+- Kotlin, Kotlin Coroutines e Kotlin Gradle Plugin (JetBrains)
+  Licença: Apache License 2.0.
+
+- KSP — Kotlin Symbol Processing (Google)
+  Licença: Apache License 2.0.
+
+- JUnit 4 (somente testes unitários)
+  Licença: Eclipse Public License 1.0 (EPL-1.0).
+
+- org.json / JSON-Java (somente testes unitários JVM)
+  Licença: Public Domain / JSON License.
