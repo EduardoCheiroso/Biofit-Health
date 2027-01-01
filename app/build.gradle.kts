@@ -35,7 +35,7 @@ android {
         buildConfigField(
             "String",
             "GITHUB_RELEASES_URL",
-            "\"https://api.github.com/repos/AveChristusRex/Biofit-Health/releases/latest\"",
+            "\"https://api.github.com/repos/EduardoCheiroso/Biofit-Health/releases/latest"",
         )
     }
 
