@@ -32,11 +32,11 @@ android {
             "ENABLE_GITHUB_UPDATE_CHECK",
             enableGithubUpdateCheck.toString(),
         )
-        buildConfigField(
-            "String",
-            "GITHUB_RELEASES_URL",
-            "\"https://api.github.com/repos/EduardoCheiroso/Biofit-Health/releases/latest"\"https://api.github.com/repos/EduardoCheiroso/Biofit-Health/releases/latest\"","",
-        )
+       buildConfigField(
+         "String",
+         "GITHUB_RELEASES_URL",
+         "\"https://api.github.com/repos/EduardoCheiroso/Biofit-Health/releases/latest\"",
+     )
     }
 
     val keystorePropertiesFile = rootProject.file("keystore.properties")
